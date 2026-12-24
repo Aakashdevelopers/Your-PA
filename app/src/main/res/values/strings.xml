@@ -1,0 +1,13 @@
+<resources>
+ <string name="app_name">Relay</string>
+ <string name="service_name">Relay manual scroll controls</string>
+ <string name="service_description">Shows optional scroll up and down buttons over YouTube or supported browsers. Each gesture requires a button press. Relay does not read screen text, record content, or select videos.</string>
+ <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+   <item name="android:fontFamily">sans</item>
+   <item name="android:colorAccent">#005D62</item>
+   <item name="android:windowLightStatusBar">true</item>
+   <item name="android:statusBarColor">#FBFCFE</item>
+   <item name="android:navigationBarColor">#FBFCFE</item>
+   <item name="android:windowLightNavigationBar">true</item>
+ </style>
+</resources>
